@@ -5,7 +5,7 @@ import { resolve } from 'node:path';
 
 // Issue #8: the package is "type": "module", so the CommonJS build needs its own
 // package.json saying "commonjs", or Node parses dist/cjs as ESM and require() throws.
-const root = resolve(__dirname, '../..');
+const root = resolve(__dirname, '..');
 const built = existsSync(resolve(root, 'dist/cjs/index.js'));
 
 describe.skipIf(!built)('CommonJS build', () => {
