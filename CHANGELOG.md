@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.8.1] - 2026-12-07
+
+### Fixed
+- `require("nostr-nsec-seedphrase")` works again. The package is an ES module, so the
+  CommonJS build in `dist/cjs` is now marked with its own `package.json`
+  (`{"type": "commonjs"}`) and Node no longer parses it as ESM. Fixes #8, thanks to
+  @trackoor for the clear report.
+
 ## [0.8.0] - 2026-07-16
 
 ### Changed
