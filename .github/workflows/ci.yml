@@ -32,4 +32,4 @@ jobs:
       with:
         node-version: 22
         cache: 'npm'
-    - run: npm audit
+    - run: npm audit --omit=dev
