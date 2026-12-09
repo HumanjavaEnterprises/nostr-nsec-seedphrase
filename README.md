@@ -11,7 +11,7 @@
 
 </div>
 
-A focused TypeScript library for Nostr key management and seedphrase functionality, with seamless integration with nostr-crypto-utils. This package specializes in converting between nsec keys and seed phrases, managing delegations, and handling various key formats.
+A focused TypeScript library for Nostr key management and seedphrase functionality, with seamless integration with nostr-crypto-utils. This package derives Nostr keys from BIP39 seed phrases using standard NIP-06 (`m/44'/1237'/0'/0/0`), and handles key formats (hex, nsec/npub, ncryptsec). Derivation is one way: a seed phrase gives you a key, but an existing nsec cannot be turned back into the seed phrase that produced it. For backing up an existing nsec, use `toNcryptsec` (NIP-49).
 
 > **Release note — v0.8.0 (staged, pending publish).** Part of the coordinated
 > 2026-07 correctness pass across the Nostr library family. This release makes
