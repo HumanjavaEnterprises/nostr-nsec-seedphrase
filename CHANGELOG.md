@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.9.0] - unreleased (2026-11 review fixes)
 
 ### Breaking
+- **Node.js 22.12 or newer is required** (`engines`). Node 20 is past end of life. CI now runs on Node 22, 24 and 26.
 - **NIP-19 helpers now reject wrong-length and out-of-range input.**
   `hexToNsec`, `privateKeyToNsec`, `nip19.nsecEncode`, `hexToNpub`,
   `nip19.npubEncode` and `nip19.noteEncode` require exactly 32 bytes;
