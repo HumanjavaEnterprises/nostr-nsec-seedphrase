@@ -25,6 +25,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   `Invalid npub: wrong prefix` instead of `Invalid npub format`; invalid nsec
   values throw `Invalid private key: must be 32 bytes with 0 < d < n`.
 - `toNcryptsec` rejects keys that are not 32 bytes with 0 < d < n.
+- `fromNcryptsec` refuses an `ncryptsec` with scrypt `log_n` above 18 by default
+  (256 MiB of memory; the value comes from the input). Pass `{ maxLogN }`
+  (at most 22) as the third argument to open stronger keys.
 - `seedPhraseToKeyPair` / `seedPhraseToPrivateKey`: a non-object second
   argument throws a `TypeError` (`null` / `undefined` mean defaults).
 - **No console output.** The library no longer writes to the console

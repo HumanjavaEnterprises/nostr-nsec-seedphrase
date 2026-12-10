@@ -14,8 +14,7 @@
 A focused TypeScript library for Nostr key management: BIP-39 seed phrases,
 standard NIP-06 key derivation, NIP-19 bech32 keys, NIP-01 event signing and
 NIP-49 password-encrypted keys (`ncryptsec`). It depends only on the audited
-`@noble` / `@scure` libraries plus `nostr-crypto-utils` (for NIP-49); no
-`nostr-tools`.
+`@noble` / `@scure` libraries plus `nostr-crypto-utils` (for NIP-49).
 Derivation is one way: a seed phrase gives you a key, but an existing nsec cannot be
 turned back into the seed phrase that produced it. For backing up an existing nsec,
 use `toNcryptsec` (NIP-49).

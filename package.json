@@ -96,7 +96,7 @@
     "@scure/bip32": "^2.2.0",
     "@scure/bip39": "~2.2.0",
     "bech32": "^2.0.0",
-    "nostr-crypto-utils": "^0.9.3"
+    "nostr-crypto-utils": "^0.10.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
