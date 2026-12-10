@@ -405,8 +405,8 @@ function toNcryptsec(privateKeyHex, password, logn = 16) {
     secretBytes.fill(0);
   }
 }
-function fromNcryptsec(ncryptsec, password) {
-  const secretBytes = (0, import_nip49.decrypt)(ncryptsec, password);
+function fromNcryptsec(ncryptsec, password, options) {
+  const secretBytes = (0, import_nip49.decrypt)(ncryptsec, password, options ?? {});
   const hex = (0, import_utils.bytesToHex)(secretBytes);
   secretBytes.fill(0);
   return hex;

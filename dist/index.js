@@ -668,14 +668,16 @@ export function toNcryptsec(privateKeyHex, password, logn = 16) {
  * Decrypts an ncryptsec bech32 string back to a hex private key (NIP-49)
  * @param {string} ncryptsec - The bech32-encoded ncryptsec string
  * @param {string} password - The password used for encryption
+ * @param {{ maxLogN?: number }} [options] - `maxLogN` is the largest scrypt log_n accepted (default 18, at most 22).
+ *   Raise it to open a key made with `toNcryptsec(key, password, logn)` where logn is above 18.
  * @returns {string} The hex-encoded private key
- * @throws {Error} If decryption fails (wrong password, invalid format, etc.)
+ * @throws {Error} If decryption fails (wrong password, invalid format, log_n above maxLogN, etc.)
  * @example
  * const privateKeyHex = fromNcryptsec("ncryptsec1...", "my-strong-password");
  * console.log(privateKeyHex); // "1234567890abcdef..."
  */
-export function fromNcryptsec(ncryptsec, password) {
-    const secretBytes = nip49Decrypt(ncryptsec, password);
+export function fromNcryptsec(ncryptsec, password, options) {
+    const secretBytes = nip49Decrypt(ncryptsec, password, options ?? {});
     const hex = bytesToHex(secretBytes);
     secretBytes.fill(0); // zero sensitive material
     return hex;
