@@ -1,6 +1,6 @@
 {
   "name": "nostr-nsec-seedphrase",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "description": "TypeScript library for Nostr key management with BIP-39 seed phrases: NIP-06 derivation (account index + optional passphrase), NIP-19 bech32 keys, NIP-01 event signing, NIP-49 ncryptsec. ESM, CommonJS and browser/Workers builds.",
   "type": "module",
   "main": "./dist/index.js",
@@ -96,7 +96,7 @@
     "@scure/bip32": "^2.2.0",
     "@scure/bip39": "~2.2.0",
     "bech32": "^2.0.0",
-    "nostr-crypto-utils": "^0.10.0"
+    "nostr-crypto-utils": ">=0.10.0 <0.12.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
