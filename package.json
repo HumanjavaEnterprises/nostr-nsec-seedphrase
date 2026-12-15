@@ -65,7 +65,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/humanjavaenterprises/nostr-nsec-seedphrase.git"
+    "url": "git+https://github.com/HumanjavaEnterprises/nostr-nsec-seedphrase.git"
   },
   "keywords": [
     "nostr",
@@ -87,9 +87,9 @@
   "author": "vveerrgg",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/humanjavaenterprises/nostr-nsec-seedphrase/issues"
+    "url": "https://github.com/HumanjavaEnterprises/nostr-nsec-seedphrase/issues"
   },
-  "homepage": "https://github.com/humanjavaenterprises/nostr-nsec-seedphrase#readme",
+  "homepage": "https://github.com/HumanjavaEnterprises/nostr-nsec-seedphrase#readme",
   "dependencies": {
     "@noble/curves": "^2.0.1",
     "@noble/hashes": "^2.0.1",
