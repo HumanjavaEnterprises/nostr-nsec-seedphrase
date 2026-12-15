@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- Minimum Node.js is now 24.24.0 (Node security release 2026-12-07); CI tests Node 24 and 26.
+
 ## [0.9.0] - unreleased (2026-11 review fixes)
 
 ### Breaking

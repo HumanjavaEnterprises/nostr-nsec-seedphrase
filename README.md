@@ -57,7 +57,7 @@ use `toNcryptsec` (NIP-49).
 npm install nostr-nsec-seedphrase
 ```
 
-Requires Node.js 22.12 or later (or any modern browser / Cloudflare Workers).
+Requires Node.js 24.24 or later (or any modern browser / Cloudflare Workers).
 
 ## Quick Start
 
