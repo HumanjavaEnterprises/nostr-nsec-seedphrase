@@ -1,69 +1,61 @@
-# Contributing to Nostr Nsec Seedphrase Library
+# Contributing to nostr-nsec-seedphrase
 
-First off, thank you for considering contributing to the Nostr Nsec Seedphrase Library! It's people like you that make this library better for everyone.
+Thank you for considering a contribution.
 
 ## Code of Conduct
 
-This project and everyone participating in it is governed by our Code of Conduct. By participating, you are expected to uphold this code.
+Everyone taking part in this project is expected to follow the
+[Code of Conduct](CODE_OF_CONDUCT.md).
 
-## How Can I Contribute?
+## Reporting security issues
 
-### Reporting Bugs
+Never report a vulnerability in a public issue. Use a private advisory:
+https://github.com/HumanjavaEnterprises/nostr-nsec-seedphrase/security/advisories/new
 
-Before creating bug reports, please check the issue list as you might find out that you don't need to create one. When you are creating a bug report, please include as many details as possible:
+## Reporting bugs and suggesting features
 
-* Use a clear and descriptive title
-* Describe the exact steps which reproduce the problem
-* Provide specific examples to demonstrate the steps
-* Describe the behavior you observed after following the steps
-* Explain which behavior you expected to see instead and why
-* Include any error messages or logs
+Use the issue templates at
+https://github.com/HumanjavaEnterprises/nostr-nsec-seedphrase/issues/new/choose and search the
+existing issues first. A good report includes a clear title, exact steps to
+reproduce, a minimal code example, what you expected and what happened, and your
+runtime and package version.
 
-### Suggesting Enhancements
+## Development setup
 
-If you have a suggestion for the library, we'd love to hear about it. Before creating enhancement suggestions, please check the issue list as you might find out that you don't need to create one.
-
-When you are creating an enhancement suggestion, please include as many details as possible:
-
-* Use a clear and descriptive title
-* Provide a step-by-step description of the suggested enhancement
-* Provide specific examples to demonstrate the steps
-* Describe the current behavior and explain which behavior you expected to see instead
-
-### Pull Requests
-
-* Fill in the required template
-* Do not include issue numbers in the PR title
-* Follow the TypeScript styleguide
-* Include thoughtfully-worded, well-structured tests
-* Document new code
-* End all files with a newline
-
-## Development Process
-
-1. Fork the repository
-2. Create a new branch for your feature or bug fix
-3. Write your code
-4. Write or update tests as needed
-5. Run the test suite
-6. Push your changes
-7. Submit a pull request
-
-## Testing
-
-We use Vitest for testing. Please ensure all tests pass before submitting a pull request:
+Requirements: Node.js 24.24 or newer (`.nvmrc` pins 24).
 
 ```bash
-npm test
+git clone https://github.com/<your-username>/nostr-nsec-seedphrase.git
+cd nostr-nsec-seedphrase
+nvm use
+npm install
 ```
 
-## Style Guide
+## Before opening a pull request
 
-* Use TypeScript
-* Follow the existing code style
-* Write descriptive commit messages
-* Document your code with JSDoc comments
+Run these and make sure they pass:
+
+```bash
+npm run lint
+npm run typecheck
+npm test
+npm run build
+```
+
+## Pull requests
+
+1. Fork the repo and branch from `main`.
+2. Keep each change focused, and add or update tests.
+3. Update README.md and CHANGELOG.md when behavior changes.
+4. Fill in the pull request template.
+
+## Style
+
+- TypeScript, following the existing code style.
+- JSDoc on public APIs.
+- Prefer zero new runtime dependencies. This family uses its own Nostr libraries,
+  not `nostr-tools`.
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under the MIT License.
+By contributing, you agree that your contributions are licensed under the MIT License.
